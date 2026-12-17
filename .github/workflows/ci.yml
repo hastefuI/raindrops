@@ -16,9 +16,9 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
       # Installed for CI only. Bump deliberately to test against a newer host.
-      - run: npm install -g @anthropic-ai/claude-code@2.1.322
+      - run: npm install -g @anthropic-ai/claude-code@2.1.351
       - run: npm test
       - run: npm run validate
       - run: npm run test:mod
